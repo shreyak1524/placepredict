@@ -1,0 +1,33 @@
+{
+  "model_sha256": "7da78f9374d317223580724113868a30d1ca1fbf6bcd4e45e478206e3e58633d",
+  "test_size": 11,
+  "test": {
+    "Accuracy": 0.8181818181818182,
+    "Precision": 1.0,
+    "Recall": 0.75,
+    "F1-score": 0.8571428571428571
+  },
+  "baseline_accuracy": 0.7272727272727273,
+  "confusion_matrix": [
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      6
+    ]
+  ],
+  "cv_scores": [
+    0.8181818181818182,
+    0.7272727272727273,
+    0.5454545454545454,
+    0.7,
+    0.6
+  ],
+  "cv_mean": 0.6781818181818182,
+  "repeat_check": {
+    "test_rows_with_twin": 2,
+    "grouped_cv_mean": 0.6618181818181817
+  }
+}

@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#14808C"
+backgroundColor = "#F6F8FA"
+secondaryBackgroundColor = "#EAF0F5"
+textColor = "#12263F"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+baseRadius = "0.5rem"
+
+[theme.sidebar]
+backgroundColor = "#12263F"
+secondaryBackgroundColor = "#1D3757"
+textColor = "#EAF0F5"
